@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-madrasah-green-50: #ecfdf5; /* emerald-50 */
+  --color-madrasah-green-100: #d1fae5; /* emerald-100 */
+  --color-madrasah-green-600: #059669; /* emerald-600 */
+  --color-madrasah-green-650: #047857; /* emerald-700 */
+  --color-madrasah-green-700: #065f46; /* emerald-800 */
+  --color-madrasah-green-750: #065f46;
+  --color-madrasah-green-800: #064e3b; /* emerald-900 */
+  --color-madrasah-green-850: #022c22; /* emerald-950 */
+  --color-madrasah-green-900: #064e3b; /* emerald-900 */
+  --color-madrasah-green-950: #022c22; /* emerald-950 */
+  
+  --color-madrasah-yellow-50: #fefce8; /* yellow-50 */
+  --color-madrasah-yellow-100: #fef9c3; /* yellow-100 */
+  --color-madrasah-yellow-101: #facc15; /* yellow-400 */
+  --color-madrasah-yellow-105: #facc15;
+  --color-madrasah-yellow-500: #facc15; /* yellow-400 */
+  --color-madrasah-yellow-600: #eab308; /* yellow-500 */
+  --color-madrasah-yellow-700: #a16207; /* yellow-700 */
+  --color-madrasah-yellow-750: #ca8a04; /* yellow-600 */
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f8fafc; /* slate-50 */
+  color: #0f172a; /* slate-900 */
+}
+
+h1, h2, h3, h4, .font-academic {
+  font-family: var(--font-serif);
+}
+
+/* Oxford & Geometric Balance style overrides */
+.oxford-border {
+  border-color: #065f46; /* emerald-800 */
+}
+
+.oxford-focus-ring {
+  box-shadow: 0 0 0 2px #facc15; /* yellow-400 */
+}
+
+/* Force rounded corners to be crisp/sm like Geometric Balance */
+.rounded, .rounded-md, .rounded-lg, .rounded-xl, .rounded-2xl {
+  border-radius: 0.125rem !important; /* rounded-sm */
+}
+
+/* Keep circle rounded elements safe */
+.rounded-full {
+  border-radius: 9999px !important;
+}
+
+/* Spotlit background for container cards & heroes */
+.hero-spotlight {
+  background-image: radial-gradient(circle at center, rgba(250, 204, 21, 0.18) 0%, transparent 70%);
+}
+
+.card-geometric {
+  border-top-width: 4px !important;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1) !important;
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 200s;
+}
+
+.card-geometric:hover {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1) !important;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Madrasah Oxford Portal & Cloudflare Guide",
+  "description": "Premium Oxford-styled Madrasah dashboard featuring academics, curricula, PPDB information, answer correction tools, and fully detailed step-by-step Cloudflare Worker/Pages/KV/R2 deployment guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
